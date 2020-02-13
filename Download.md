@@ -1,0 +1,1 @@
+Official release binaries can be downloaded [here](https://github.com/mat127/wine-rating-calc/releases).
